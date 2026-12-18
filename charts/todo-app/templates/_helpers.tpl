@@ -18,6 +18,7 @@ app.kubernetes.io/name: {{ include "todo-app.fullname" . }}
 app.kubernetes.io/environment: {{ . }}
 {{- end }}
 app.kubernetes.io/managed-by: {{ .Release.Service }}
+student-id: {{ .Values.studentId | quote }}
 helm.sh/chart: {{ printf "%s-%s" .Chart.Name .Chart.Version }}
 {{- end -}}
 

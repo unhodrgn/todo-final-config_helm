@@ -1,0 +1,9 @@
+# values-dev.yaml — 환경 dev (네임스페이스 todo-20240233-dev), 차트 기본값과의 차이만
+environment: dev
+
+image:
+  repository: asia-northeast3-docker.pkg.dev/ssu-agent-vertex-517206/nguyenchilong-repo/todo-gemini-agent-final
+  tag: "final-20240233@sha256:ea07dd6caef39c947493c53a08ca31b11e27d46e57399d2c0c2b4ce226743237"   # <태그>@sha256:... (Digest 고정)
+
+cleanup:
+  removeEnvs: ""               # 세 환경을 동시에 유지 (PostSync 정리 Hook 비활성)

@@ -1,6 +1,6 @@
 apiVersion: v2
 name: todo-app
-description: getting-started-todo-app-claude-agent (FastAPI + SQLite + Google ADK) — dev · stg · prod 공통 차트
+description: todo-final-20240233 (FastAPI + SQLite + Google ADK) — dev · stg · prod 공통 차트 (기말고사 20240233)
 type: application
-version: 0.1.0          # 차트(템플릿) 자체의 버전 — 템플릿을 고칠 때 올림
-appVersion: "main"      # 참고용. 실제 이미지 태그는 envs/<env>/values.yaml 의 image.tag
+version: 0.33.0                 # 0.<학번 끝 2자리>.0
+appVersion: "final-20240233"    # 참고용. 실제 이미지는 values-<env>.yaml 의 image.tag (<태그>@sha256:...)
